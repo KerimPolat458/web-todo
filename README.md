@@ -1,16 +1,37 @@
-# React + Vite
+# Yapılacaklar (Todo) Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React + Vite + Tailwind CSS ile geliştirilmiş basit bir yapılacaklar listesi. Görevler tarayıcının **localStorage** alanında saklanır; backend gerekmez.
 
-Currently, two official plugins are available:
+**Canlı link:** https://kerimpolat-web-todo.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Uygulama ekran görüntüsü](screenshots/01-todo-listesi.png)
 
-## React Compiler
+## Özellikler
+- **Ekle:** Yeni görev eklenir.
+- **Listele:** Görevler listelenir, tamamlananlar üstü çizili görünür.
+- **Güncelle:** Görev metni düzenlenir (Enter ile kaydet, Esc ile vazgeç); görev tamamlandı olarak işaretlenir.
+- **Sil:** Görev listeden kaldırılır.
+- Sayfa yenilense de görevler korunur.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Kullanılan teknolojiler
+React, Vite, Tailwind CSS
 
-## Expanding the Oxlint configuration
+## Klasör yapısı
+```
+src/
+  components/   # TodoForm, TodoList, TodoItem
+  pages/        # Home sayfası
+  interfaces/   # Todo veri yapısı ve yardımcıları
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Kurulum
+```bash
+git clone https://github.com/KerimPolat458/web-todo.git
+cd web-todo
+npm install
+npm run dev      # geliştirme sunucusu
+npm run build    # dist/ klasörüne üretim derlemesi
+```
+
+## Yayınlama (Netlify)
+Build komutu: `npm run build` · Publish dizini: `dist`
